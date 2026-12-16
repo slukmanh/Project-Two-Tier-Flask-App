@@ -1,4 +1,4 @@
-# 🚀 Two-Tier Flask Application — Automated CI/CD & DevSecOps Pipeline
+#  Two-Tier Flask Application — Automated CI/CD & DevSecOps Pipeline
 
 ![AWS EC2](https://img.shields.io/badge/AWS-EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
@@ -10,7 +10,7 @@ An automated end-to-end CI/CD pipeline deploying a containerized **Two-Tier Flas
 
 ---
 
-## 🏗️ CI/CD & System Architecture
+##  CI/CD & System Architecture
 
 ```mermaid
 graph LR
@@ -24,7 +24,7 @@ graph LR
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
@@ -36,7 +36,7 @@ graph LR
 
 ---
 
-## ⚙️ Pipeline Stages
+##  Pipeline Stages
 
 1. **Code Checkout:** GitHub Webhook notifies Jenkins immediately upon a push to `main` and pulls the latest source code.
 2. **Docker Image Build:** Builds a fresh Docker image for the Python Flask application.
@@ -45,7 +45,7 @@ graph LR
 
 ---
 
-## 📸 Proof of Work
+##  Proof of Work
 
 ### 1. AWS Infrastructure & Networking
 | AWS EC2 Instance Running | EC2 Security Group Rules |
@@ -71,7 +71,7 @@ graph LR
 
 ---
 
-## 🚀 How to Run Locally
+##  How to Run Locally
 
 ```bash
 # 1. Clone the repository
